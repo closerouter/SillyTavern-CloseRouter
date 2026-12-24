@@ -1,0 +1,17 @@
+{
+    "display_name": "CloseRouter",
+    "author": "CloseRouter",
+    "version": "1.0.0",
+    "homePage": "https://github.com/closerouter/SillyTavern-CloseRouter",
+    "js": "index.js",
+    "loading_order": 100,
+    "auto_update": true,
+    "hooks": {
+        "activate": "onActivate",
+        "enable": "onActivate",
+        "disable": "onDisable",
+        "delete": "onDisable",
+        "clean": "onDisable"
+    },
+    "minimum_client_version": "1.20.0"
+}
